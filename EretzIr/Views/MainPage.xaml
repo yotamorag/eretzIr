@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="EretzIr.Views.MainPage"
+    Title="בסיס MVVM"
+    FlowDirection="RightToLeft">
+
+    <VerticalStackLayout
+        Padding="28"
+        Spacing="18"
+        VerticalOptions="Center">
+
+        <Label
+            Text="תשתית פרויקט ארץ עיר"
+            FontSize="26"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="{Binding PlayerName}"
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="{Binding Score, StringFormat='ניקוד: {0}'}"
+            FontSize="24"
+            HorizontalOptions="Center" />
+
+        <Button
+            Text="הוסף נקודה"
+            Command="{Binding AddPointCommand}" />
+
+        <Button
+            Text="אפס ניקוד"
+            Command="{Binding ResetCommand}"
+            BackgroundColor="Gray" />
+
+    </VerticalStackLayout>
+</ContentPage>
