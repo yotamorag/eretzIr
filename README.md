@@ -1,6 +1,6 @@
 # Eretz Ir — MVVM starter
 
-A minimal .NET MAUI starter project for learning the MVVM architecture.
+A minimal .NET MAUI Android starter project for learning MVVM.
 
 ## Included structure
 
@@ -9,6 +9,7 @@ A minimal .NET MAUI starter project for learning the MVVM architecture.
 - **ViewModels** — presentation state, property notifications, and commands.
 - **Interfaces** — contracts implemented by services.
 - **Services** — reusable application logic.
+- **Platforms/Android** — Android app entry point and manifest.
 - **MauiProgram.cs** — dependency-injection registrations.
 - **App.xaml / App.xaml.cs** — application startup.
 
@@ -16,15 +17,13 @@ A minimal .NET MAUI starter project for learning the MVVM architecture.
 
 The starter screen displays a player's name and score. The buttons add a point and reset the score. The View binds to the ViewModel; the ViewModel uses an interface to call the service.
 
-## Open in Visual Studio
+## Open in Visual Studio 2026
 
-1. Clone or download this repository.
-2. Open `EretzIr.sln` in Visual Studio with the **.NET Multi-platform App UI development** workload installed.
+1. Install the **.NET Multi-platform App UI development** workload.
+2. Open `EretzIr.sln`.
 3. Restore NuGet packages.
-4. Select an available target, such as Windows Machine or an Android emulator, and run.
+4. Select an Android emulator or connected Android device and run.
 
-### Target framework note
+This starter intentionally targets Android only to avoid unrelated Windows packaging configuration while learning the app. It targets .NET 11 and uses the MAUI version supplied by the installed .NET 11 MAUI workload.
 
-The project targets .NET MAUI 11. If the .NET 11 SDK/workload is not installed in your Visual Studio installation, change each `net11.0` target in `EretzIr.csproj` to the MAUI/.NET version installed on your machine (for example, `net10.0`).
-
-This is only the MVVM foundation. It does not yet implement the Eretz Ir game, database, validation, or additional screens.
+This is the MVVM foundation only. It does not yet implement the Eretz Ir game or a database.
