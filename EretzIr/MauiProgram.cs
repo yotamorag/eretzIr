@@ -2,7 +2,9 @@ using EretzIr.Interfaces;
 using EretzIr.Services;
 using EretzIr.ViewModels;
 using EretzIr.Views;
+using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
+using Microsoft.Maui.Hosting;
 
 namespace EretzIr;
 
